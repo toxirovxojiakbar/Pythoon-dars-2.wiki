@@ -1,0 +1,2 @@
+Welcome to the Pythoon-dars-2 wiki!
+kjijdsjdhsjifjijijfigitsmksibjsidomsiodjbsoidjsoidjiojiojigiitktkgiiiiikkhkkkdiii
